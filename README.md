@@ -10,6 +10,6 @@
 <details>
 <summary><b>byi</b></summary>
 
-texto texto texto texto texto texto
+My activity can be sporadic. I am very selective about whom I choose to interact with, including friends.
 
 </details>
