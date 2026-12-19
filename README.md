@@ -10,8 +10,12 @@
 <details>
 <summary><b>byi</b></summary>
 
-My activity can be sporadic. I can be very selective about who I choose to interact with depending on my mood, and that includes friends. I have a very dark sense of humor, I enjoy discussing taboo subjects, and I will use slurs that I am able to reclaim. I don’t use tone tags, so if you need something clarified or would like me to add a tag to something, just let me know. I also interact a lot with problematic media (that doesn't mean I don't condemn it).
+My activity can be sporadic. I tend to be selective about who I want to interact with depending on my mood, and that includes friends.
+
+I don’t like to police myself; if you’re a sensitive person, we won’t get along. I have a very dark sense of humor, enjoy discussing taboo subjects, frequently engage with problematic media, and I will use slurs that I am able to reclaim.
+
+That said, I will still respect you and your boundaries, and I obviously condemn real-life harmful and/or criminal behavior. I just don't like being overly moralistic about everything.
+
+I don't use tone tags, but if you ever need clarification or would prefer me to use them in certain situations, just let me know.
 
 </details>
-
-<img align="right" width="50%" src="https://cdn.discordapp.com/attachments/1560041326706298980/1583606112102649997/9.png?ex=6b26ff9f&is=6b25ae1f&hm=11534d4fb3ca8dcdfdd163e26478ec0a4496cffaa7ac40bcbeae3dd0e9565f86">
